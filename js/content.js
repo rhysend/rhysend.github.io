@@ -6,7 +6,7 @@
 // or registration is left off the page.
 
 export const facts = {
-  email: "contact@rhysend.com",
+  email: "contact@rhysenddigital.com",
   phone: "",
   registration: "",
 };
