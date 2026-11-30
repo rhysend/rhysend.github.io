@@ -6,7 +6,7 @@
 // or registration is left off the page.
 
 export const facts = {
-  email: "contact@rhysenddigital.com",
+  email: "enquiry@rhysenddigital.com",
   phone: "",
   registration: "",
 };
@@ -58,7 +58,7 @@ export const text = {
     partnerTitle: "Partners",
     placeholder: "How can we help?",
     button: "Send email",
-    opened: "Send your draft from your email app. A copy stays on this page for this session.",
+    opened: "", // message after send button pressed
     needNote: "Enter a message to create an email draft.",
     subject: "Enquiry for Rhysend Digital",
     firmTitle: "About",
@@ -111,7 +111,7 @@ export const text = {
     partnerTitle: "合作夥伴",
     placeholder: "請簡述你需要的協助",
     button: "發送電郵",
-    opened: "請在電郵程式內寄出草稿。本次瀏覽期間，這頁會保留你輸入的內容。",
+    opened: "",
     needNote: "請先輸入查詢內容，再開啟電郵草稿。",
     subject: "致昇韻數科的查詢",
     firmTitle: "關於我們",
@@ -164,7 +164,7 @@ export const text = {
     partnerTitle: "合作伙伴",
     placeholder: "请简述您需要的帮助",
     button: "发送邮件",
-    opened: "请在邮件应用中发送草稿。本次浏览期间，此页面会保留您输入的内容。",
+    opened: "",
     needNote: "请先输入咨询内容，再打开邮件草稿。",
     subject: "致昇韵数科的咨询",
     firmTitle: "关于我们",
