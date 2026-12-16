@@ -1,0 +1,50 @@
+.lilai-page [hidden] {
+  display: none !important;
+}
+
+.lilai-page .wrap {
+  max-width: 64rem;
+}
+
+.lilai-page h1 {
+  max-width: none;
+  text-align: center;
+}
+
+.lilai-page .brand {
+  margin-right: 0;
+}
+
+.lilai-page .lang {
+  margin-left: auto;
+}
+
+.lilai-page .kind {
+  grid-template-columns: minmax(14rem, 1fr) minmax(0, 2.2fr);
+}
+
+.lilai-page a:not(.brand):not(.skip) {
+  color: var(--accent);
+  text-underline-offset: 0.18em;
+  overflow-wrap: anywhere;
+}
+
+.lilai-related {
+  margin-top: 1.25rem;
+}
+
+.lilai-related a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+@media (max-width: 760px) {
+  .lilai-page .kind {
+    grid-template-columns: 1fr;
+  }
+
+  .lilai-page .kinds {
+    margin-top: 2rem;
+  }
+}
